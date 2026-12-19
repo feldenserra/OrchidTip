@@ -1,0 +1,3 @@
+nicegui
+numpy
+matplotlib

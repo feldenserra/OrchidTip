@@ -1,0 +1,42 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE configuration
+.idea/
+.vscode/
+*.swp
+*.swo
+.cursor/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# SQLite database files and associated WAL/SHM files
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# Environment files
+.env
+.env.*
