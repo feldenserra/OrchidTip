@@ -40,3 +40,6 @@ env/
 # Environment files
 .env
 .env.*
+
+# Service logs
+data/logs/
