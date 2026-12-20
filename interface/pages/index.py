@@ -1,5 +1,5 @@
 from nicegui import ui
-from interface.components.ui_layout import build_layout
+from interface.components import build_layout
 
 def build_index_page():
     build_layout()
@@ -7,4 +7,3 @@ def build_index_page():
         ui.label("Simulation Workspace !")
         ui.label("No simulation is currently running.")
 
-    ui.link('Bank Page !','bank-sim')
